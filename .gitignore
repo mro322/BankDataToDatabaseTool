@@ -1,0 +1,13 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local config / secrets
+.env
+*.local

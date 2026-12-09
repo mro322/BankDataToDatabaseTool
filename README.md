@@ -20,7 +20,9 @@ Import and store bank transaction data (e.g. CSV exports from banking portals) i
 - TBD
 
 ## Getting started
-- TBD
+- Create the virtual environment: `python -m venv .venv`
+- Activate it: `.venv\Scripts\activate` (Windows) or `source .venv/bin/activate` (Linux/macOS)
+- Install dependencies: `pip install -r requirements.txt` (create this file when adding libraries)
 
 ## Status
 - TBD
